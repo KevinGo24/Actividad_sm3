@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: cadetblue;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* Cambiamos 100% por 100vh para asegurar que ocupe toda la pantalla */
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    /* Evita que aparezcan barras de scroll innecesarias */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    /* Centrado vertical (arriba a abajo) */
+    justify-content: center;
+    /* <--- ¡TE FALTABA ESTE para el centrado horizontal! */
+}
+
+.container {
+    border: solid 2px white;
+    justify-content: space-evenly;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+p{
+    font-weight: bolder;
+    font-size: 20px;
+    text-align: left;
+    text-decoration: underline;
+}
+
+input,select{
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button{
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bolder;
+    letter-spacing: 4px;
+    transition: .5s;
+}
+
+button:hover{
+    background: linear-gradient(150deg, cadetblue,white);
+    cursor: pointer;
+}

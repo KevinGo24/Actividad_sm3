@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/index.css">
+    <title>Sistema de tarea</title>
+</head>
+<body>
+    <div class="container">
+        <p>Agregar tareas</p>
+        <input type="text" id="agregarTareas">
+        <p>marcador de tareas</p>
+        <input type="text" id="marcadorTareas">
+        <p>Filtro de tareas</p>
+        <select id="opciones" name="opciones">
+            <option value="todas">Todas</option>
+            <option value="completada">Completada</option>
+            <option value="pendiente">Pendiente</option>
+        </select>
+        <label  id="mensaje"></label>
+        <button id="guardar" onclick="guardar()">Guardar</button>
+        <button id="eliminar" onclick="eliminar()">Eliminar</button>
+        <ul id="items">
+        </ul>
+    </div>
+    <script src="./scripts/index.js"></script>
+</body>
+</html>
